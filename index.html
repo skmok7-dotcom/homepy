@@ -1,0 +1,119 @@
+<!-- ... existing code ... -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>아미성결교회</title>
+    <!-- 웹폰트 연결 (고딕체 추가: Noto Sans KR) -->
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Noto+Sans+KR:wght@400;600&family=Noto+Serif+KR:wght@300;400;600;900&display=swap" rel="stylesheet">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+<!-- ... existing code ... -->
+        .denomination { font-size: 0.7rem; color: #555; font-weight: 600; line-height: 1; margin-bottom: 2px; }
+        .church-name { font-size: 1.6rem; font-weight: 900; letter-spacing: -1px; line-height: 1; }
+
+        /* 메뉴바 영역이 남는 공간을 모두 차지하여 균일하게 퍼지도록 설정 */
+        .pc-nav { height: 100%; display: flex; align-items: center; flex: 1; justify-content: center; margin: 0 30px; }
+        .pc-nav-list { display: flex; justify-content: space-between; width: 100%; max-width: 750px; height: 100%; }
+        .pc-nav-item { 
+            font-family: 'Noto Sans KR', sans-serif; /* 고딕체 적용 */
+            position: relative; 
+            font-weight: 600; 
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            height: 100%;
+            cursor: pointer;
+        }
+        .pc-nav-item:hover { color: #000; }
+        
+        /* 서브메뉴 (기본은 숨김, 마우스 올리면 보임) */
+        .dropdown {
+            font-family: 'Noto Sans KR', sans-serif; /* 서브메뉴도 고딕체 적용 */
+            visibility: hidden;
+            opacity: 0;
+            position: absolute; 
+<!-- ... existing code ... -->
+        .mobile-menu-header { padding: 20px; text-align: right; border-bottom: 1px solid #eee; }
+        .close-btn { background: none; border: none; font-size: 1.8rem; cursor: pointer; color: #333; }
+        
+        .mobile-nav-list { padding: 20px 0; font-family: 'Noto Sans KR', sans-serif; /* 모바일 슬라이드 메뉴도 고딕체 적용 */ }
+        .mobile-nav-item { border-bottom: 1px solid #f5f5f5; }
+        .mobile-nav-title { display: block; font-weight: 600; padding: 15px 20px; font-size: 1.1rem; color: #333; }
+<!-- ... existing code ... -->
+        @media screen and (max-width: 900px) {
+            /* 모바일(좁은 화면)에서 로고와 햄버거 버튼을 나란히 두고, 메뉴바는 그 아래에 배치 */
+            .header-container { flex-direction: row; flex-wrap: wrap; justify-content: space-between; height: auto; padding: 15px 20px 0; gap: 10px; }
+            .logo { margin-bottom: 5px; }
+            .header-icons { display: flex; } /* 우측 아이콘 컨테이너 다시 표시 */
+            .icon-btn { display: none; } /* 모바일에서 사람, 자물쇠 아이콘은 숨기고 햄버거만 표시 */
+            
+            /* 모바일 가로 스크롤 메뉴 균일 간격 설정 */
+            .pc-nav { display: block; width: 100%; overflow-x: auto; white-space: nowrap; padding-bottom: 15px; -webkit-overflow-scrolling: touch; order: 3; margin-top: 5px; }
+            .pc-nav::-webkit-scrollbar { display: none; } /* 스크롤바 지저분하지 않게 숨김 */
+            .pc-nav-list { gap: 0; justify-content: space-around; min-width: 100%; height: auto; }
+            .pc-nav-item { padding: 0 10px; font-size: 1.05rem; }
+            
+            .hero-title { font-size: 4rem; text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff, 2px 3px 5px rgba(0,0,0,0.5); }
+            .hero-bible { font-size: 0.95rem; }
+<!-- ... existing code ... -->
+```
+
+이제 우측 미리보기 화면을 보시면 기존 명조체 느낌에서 깔끔한 고딕체로 변환되고, 메뉴 사이 공간이 균등하게 분배되어 훨씬 안정적인 디자인을 확인하실 수 있습니다.<!-- ... existing code ... -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>아미성결교회</title>
+    <!-- 웹폰트 연결 (고딕체 추가: Noto Sans KR) -->
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Noto+Sans+KR:wght@400;600&family=Noto+Serif+KR:wght@300;400;600;900&display=swap" rel="stylesheet">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+<!-- ... existing code ... -->
+        .denomination { font-size: 0.7rem; color: #555; font-weight: 600; line-height: 1; margin-bottom: 2px; }
+        .church-name { font-size: 1.6rem; font-weight: 900; letter-spacing: -1px; line-height: 1; }
+
+        /* 메뉴바 영역이 남는 공간을 모두 차지하여 균일하게 퍼지도록 설정 */
+        .pc-nav { height: 100%; display: flex; align-items: center; flex: 1; justify-content: center; margin: 0 30px; }
+        .pc-nav-list { display: flex; justify-content: space-between; width: 100%; max-width: 750px; height: 100%; }
+        .pc-nav-item { 
+            font-family: 'Noto Sans KR', sans-serif; /* 고딕체 적용 */
+            position: relative; 
+            font-weight: 600; 
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            height: 100%;
+            cursor: pointer;
+        }
+        .pc-nav-item:hover { color: #000; }
+        
+        /* 서브메뉴 (기본은 숨김, 마우스 올리면 보임) */
+        .dropdown {
+            font-family: 'Noto Sans KR', sans-serif; /* 서브메뉴도 고딕체 적용 */
+            visibility: hidden;
+            opacity: 0;
+            position: absolute; 
+<!-- ... existing code ... -->
+        .mobile-menu-header { padding: 20px; text-align: right; border-bottom: 1px solid #eee; }
+        .close-btn { background: none; border: none; font-size: 1.8rem; cursor: pointer; color: #333; }
+        
+        .mobile-nav-list { padding: 20px 0; font-family: 'Noto Sans KR', sans-serif; /* 모바일 슬라이드 메뉴도 고딕체 적용 */ }
+        .mobile-nav-item { border-bottom: 1px solid #f5f5f5; }
+        .mobile-nav-title { display: block; font-weight: 600; padding: 15px 20px; font-size: 1.1rem; color: #333; }
+<!-- ... existing code ... -->
+        @media screen and (max-width: 900px) {
+            /* 모바일(좁은 화면)에서 로고와 햄버거 버튼을 나란히 두고, 메뉴바는 그 아래에 배치 */
+            .header-container { flex-direction: row; flex-wrap: wrap; justify-content: space-between; height: auto; padding: 15px 20px 0; gap: 10px; }
+            .logo { margin-bottom: 5px; }
+            .header-icons { display: flex; } /* 우측 아이콘 컨테이너 다시 표시 */
+            .icon-btn { display: none; } /* 모바일에서 사람, 자물쇠 아이콘은 숨기고 햄버거만 표시 */
+            
+            /* 모바일 가로 스크롤 메뉴 균일 간격 설정 */
+            .pc-nav { display: block; width: 100%; overflow-x: auto; white-space: nowrap; padding-bottom: 15px; -webkit-overflow-scrolling: touch; order: 3; margin-top: 5px; }
+            .pc-nav::-webkit-scrollbar { display: none; } /* 스크롤바 지저분하지 않게 숨김 */
+            .pc-nav-list { gap: 0; justify-content: space-around; min-width: 100%; height: auto; }
+            .pc-nav-item { padding: 0 10px; font-size: 1.05rem; }
+            
+            .hero-title { font-size: 4rem; text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff, 2px 3px 5px rgba(0,0,0,0.5); }
+            .hero-bible { font-size: 0.95rem; }
+<!-- ... existing code ... -->
+```
+
+이제 우측 미리보기 화면을 보시면 기존 명조체 느낌에서 깔끔한 고딕체로 변환되고, 메뉴 사이 공간이 균등하게 분배되어 훨씬 안정적인 디자인을 확인하실 수 있습니다.
